@@ -1,7 +1,7 @@
 # Excitebike: World Rally – archive extractor
 
 An extractor for the `.res`, `.trk` and `.car` archives of **Excitebike: World Rally**
-(**WiiWare**), the motocross game developed by Monster Games and released by Nintendo in
+(**WiiWare**) (エキサイトバイク ワールドレース), the motocross game developed by Monster Games and released by Nintendo in
 2009.
 
 The game stores its assets in `0TSR` archives, compressed with QuickLZ, and keeps their
